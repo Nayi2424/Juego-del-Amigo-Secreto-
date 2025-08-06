@@ -44,5 +44,5 @@ Estilos no cargar : Verifica que style.cssesté en la carpeta
 👨‍💻 Autor
 [Nayarith]
 
-GitHub: @tuusuario
+GitHub: @Nayi2424
 
